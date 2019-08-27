@@ -1,0 +1,17 @@
+== Features ==
+
+[[Home]]
+
+The package will be relatively minimalist, at least in the beginning.
+
+* Twitter feed (most recent N tweets)
+* Creating pages
+* Pages can have posts related to them
+* Editing pages
+* Uploading images
+* Creating posts
+* Editing post
+* Flickr machine tag support
+* No comments
+* Tags
+* Creating a new blog (ie. site.com/personal.blog/ & site.com/technical.blog/)
